@@ -1,0 +1,10 @@
+Intentor v1
+Features:
+- summarize file
+- explain topic
+- generate quiz
+- intent classification via Groq
+- CLI interface
+
+Next idea:
+multi-tool execution (summarize → quiz)

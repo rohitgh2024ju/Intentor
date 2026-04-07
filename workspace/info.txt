@@ -1,0 +1,13 @@
+My name is Rohit, and I am a college student who is deeply interested in technology, especially Artificial Intelligence and Machine Learning. I want to understand how AI systems work internally and eventually contribute to building better AI systems that are more human-like in understanding and interaction.
+
+I have been learning programming step by step. I started with Python and have already covered many fundamental topics such as variables, conditionals, data structures, and functions. I have also built small projects like number guessing games, password generators, and simple logic-based programs to improve my coding skills.
+
+Recently I have been learning JavaScript and backend development concepts such as Node.js and Express.js. I am trying to understand concepts like asynchronous programming, event loops, promises, and server-side routing.
+
+Apart from programming, I am also studying mathematics that is useful for AI and machine learning. I am interested in building a strong foundation in linear algebra, probability, and other mathematical concepts required in ML.
+
+I enjoy thinking deeply about how complex systems work. For example, I am curious about how operating systems, programming languages, and AI models are designed internally. I prefer understanding the architecture behind systems rather than only using them.
+
+I am also working on building small projects to improve my practical skills. Recently I started building my first agentic AI project called “Intentor”, which is a command-line AI agent capable of understanding user intent and executing tasks such as summarizing text, explaining concepts, and generating quizzes.
+
+My goal in the long term is to become an engineer who can design intelligent systems that combine software, AI, and problem solving. I want to keep learning by building projects, experimenting with ideas, and improving my technical thinking.
